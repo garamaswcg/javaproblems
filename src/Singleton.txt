@@ -1,0 +1,16 @@
+Sngleton
+The design characteristrics of Singleton is that it is responsible for creating itself and managing its lifecycle and quite unique from other creational design patterns. 
+It is static in nature
+Needs to be thread safe
+Private Instance
+Private Constructor
+The above reason to ensure Singleton is responsible for Calling the Constructor and nobody else
+Typically constructors shoule not be with parameters
+Pitfalls
+Often overused
+Difficult to UnitTest
+Prototype also uses getInstance and the same can lead to confusion
+Summary
+Guarantee One Instance
+Easy to Implement
+Solves a well defined problem

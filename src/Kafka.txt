@@ -1,0 +1,26 @@
+What is Kafka
+
+Kafka is a distributed commit log. As events happen in a Micro Service Application, the applications capture these events in a log and Kafka is a system to manage these logs. The name for the logs is Topic
+Kafka writes them in an orderly fashion and write it to a disk and not alone in one disk but replicate to ensure data is not lost.
+MSA (Micro Service Application) exchange events through these topics with the help of Streams. Since data and events can be processed as soon as they are produced it helps in Real Time Analytics
+Kafka Streaming API's provide functionality for Grouping, Aggregating, Filtering and Joining to help services apply their computational logic while reading data from Topic where messages are stored
+Kafka Connector API helps in data exchange between both Kafka and external Data sources with just configuration support
+
+Why Kafka
+Supports Multiple Producers and Consumers
+So Multiple Producers can write to a Single Topic and Multiple Consumers can pick up the message from single topic.
+Compared to a traditional messaging system the message will be deleted once consumed but in Kafka the message is retained and can be picked up by other consumers
+Supports Groups and Partitions
+A single application can have partitions in Topic and Consumer Groups to support parallelism. Only one consumer from a group can consume a particular message from a Topic
+
+Kafka Architecture
+Main components of Kafka are
+	Broker (Topic)
+	ZooKeeper
+	Producer
+	Consumer
+Broker
+Kafka cluster is a collection of Kafka Brokers or Nodes. Broker or Topic is the interface through which messages are exchanged between Producer and Consumer. It is a Java process and the number of Brokers can be increased to improve scalability. One of the Broker will be identified as Cluster Leader or Cluster Controller and the rest of the Brokers will follow the leader.
+The Cluster Leader or Controller is responsible for admin tasks like managing partitions, replicas etc
+
+
